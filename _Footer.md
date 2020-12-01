@@ -38,7 +38,32 @@
 > 
 > [Github 地址](https://github.com/p4gefau1t/trojan-go/releases)
 
-## # 关于 Windows 端, Trojan go插件路径设置
+## # 关于 Windows 端, 核心文件路径安装设置
+>  打开客户端（客户端为免安装程序）
+
+![](https://i.imgur.com/PlEVrKQ.png)
+
+![](https://i.imgur.com/oajRdPf.png)
+
+![](https://i.imgur.com/R1KyShi.png)
+
+![](https://i.imgur.com/vz8T0tC.png)
+
+>  各类型节点插件安装
+
+![](https://i.imgur.com/7mG3x38.png)
+
+> 添加节点及使用
+
+![](https://i.imgur.com/iNusqPN.png)
+
+## > MacOS系统同以上安装设置方法一样（由于苹果系统安装问题请到电脑设置‘安全与隐私’选项中信任）
+
+
+
+
+
+
 
 
 
