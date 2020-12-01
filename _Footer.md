@@ -16,4 +16,15 @@
 > [MacOS Qv2ray 核心](https://vip.d0.baidupan.com/file/?AmQGOAs6BzYDClBoCz4GagM8UmoAKQMzAXRUM1dyUHxSPwcxWWdTaAUgBn0HZVZjBnIEe1ZgVyUCIwNjAjdUOQJnBg4LPwc3A2hQNQtsBjIDbVJjAGYDNgE+VHRXbVAiUm8HYVk2Uz8FawZiB2FWZAZuBCdWeVclAjgDNwJuVGcCMgZ+C2cHYQN6UDYLbgYoAzhSbwBoAzIBMVRhVzJQN1JhB2hZNVMxBTYGMgcwVjMGaQQ0VjFXMwIzA2cCaVRiAjQGZQtmBzADYFAzC20GZgN3Ui0ANgNxASBUJ1d4UDRSIAc5WWBTOgViBmAHa1ZnBmQEMVY+V3MCcQNsAjNUMAJkBmwLZwdlA2VQMAtoBj4DalJlAGsDMwEoVHxXLVA3Uj4HJ1k5UzcFdQYlByNWIAZhBDBWP1dlAjMDMgJnVGcCMgZoC2QHdQMgUG8LLwY6A2pSYgBxAzMBMlRjVyVQaFJjB35ZNlM1BWE=)
 
 ## #插件下载:
+> [QvSSPlugin](https://github.com/Qv2ray/QvPlugin-SS/releases) – 让你能在 Qv2ray 中启用 Shadowsocks SIP003 完整支持
+> 
+> [QvSSRPlugin ](https://github.com/Qv2ray/QvPlugin-SSR/releases) – 让你能在 Qv2ray 中使用 ShadowsocksR
+> 
+> [QvTrojanPlugin](https://github.com/Qv2ray/QvPlugin-Trojan/releases) – 让你能在 Qv2ray 中使用 Trojan
+> 
+> [QvNaiveProxyPlugin](https://github.com/Qv2ray/QvPlugin-NaiveProxy/releases) – 让你能在 Qv2ray 中使用 NaiveProxy
+> 
+> [QvCommandPlugin](https://github.com/Qv2ray/QvPlugin-Command/releases) – 当特殊事件发生时，运行任意指定的命令
+> 
+> [QvTrojan-GoPlugin](https://github.com/Qv2ray/QvPlugin-Trojan-Go/releases) – 让你能在 Qv2ray 中使用 Trojan-Go
 
