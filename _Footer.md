@@ -7,7 +7,7 @@
 >
 > [MacOS_64位客户端下载](https://github-releases.githubusercontent.com/192025001/3a1e8d80-d7fd-11ea-8fb2-d72ee619d718?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210328%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210328T061129Z&X-Amz-Expires=300&X-Amz-Signature=d4955093f07508f6585372b1bb577b762bca632cf1cdf688b9162da16b186e58&X-Amz-SignedHeaders=host&actor_id=48114308&key_id=0&repo_id=192025001&response-content-disposition=attachment%3B%20filename%3DQv2ray-v2.6.3.macOS-x64.dmg&response-content-type=application%2Foctet-stream)
 >
-> [WINDOWS_64位客户端下载](https://github-releases.githubusercontent.com/192025001/b4e7a880-d7fd-11ea-9f01-aad423ed2cab?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210328%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210328T060027Z&X-Amz-Expires=300&X-Amz-Signature=6dff0e8507c60f22c8969f74576079a93e0700e27f3520b3874305107db43fc3&X-Amz-SignedHeaders=host&actor_id=48114308&key_id=0&repo_id=192025001&response-content-disposition=attachment%3B%20filename%3DQv2ray.v2.6.3.Windows-x64.7z&response-content-type=application%2Foctet-stream)
+> [WINDOWS_64位客户端下载](https://github-releases.githubusercontent.com/192025001/b4e7a880-d7fd-11ea-9f01-aad423ed2cab?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210328%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210328T061236Z&X-Amz-Expires=300&X-Amz-Signature=79ec395e5670d533122f2972c3add7273a9630ed7db7064e09fe2f27ca98fa1d&X-Amz-SignedHeaders=host&actor_id=48114308&key_id=0&repo_id=192025001&response-content-disposition=attachment%3B%20filename%3DQv2ray.v2.6.3.Windows-x64.7z&response-content-type=application%2Foctet-stream)
 
 ## #Qv2ray 客户端下载
  #Qv2ray客户端 & v2ray核心:
