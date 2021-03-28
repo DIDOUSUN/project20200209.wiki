@@ -8,13 +8,13 @@
 
 ## #Qv2ray 客户端下载
  #Qv2ray客户端 & v2ray核心:
-> [Windows客户端 Qv2ray（64位）](https://github-releases.githubusercontent.com/192025001/b4e7a880-d7fd-11ea-9f01-aad423ed2cab?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210328%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210328T062854Z&X-Amz-Expires=300&X-Amz-Signature=cd61ebc62ccf5a49d86f9fc2e5df0997d663e0ffed3dc3f20d4e09a0f8b1cf74&X-Amz-SignedHeaders=host&actor_id=48114308&key_id=0&repo_id=192025001&response-content-disposition=attachment%3B%20filename%3DQv2ray.v2.6.3.Windows-x64.7z&response-content-type=application%2Foctet-stream)
+> [Windows客户端 Qv2ray（64位）](https://doc-0o-60-docs.googleusercontent.com/docs/securesc/l6eb70f3h8knrgh023ma3a06pru3ccha/hco0iotvur32f08qhhd57n5ogfprvdoa/1616914425000/09321647466288962575/09321647466288962575/17jFHHNi4KPtd7ImLr8E-bA1hDW4VHdou?e=download&authuser=0)
 >
-> [Windows v2ray 核心（64位)](https://github-releases.githubusercontent.com/181461073/4f280700-ed3e-11ea-870b-40a27830fa44?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210328%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210328T062615Z&X-Amz-Expires=300&X-Amz-Signature=17952a39d713a2cfd119e58edc2a790bd24711473581fe439301ce8e4fdf6315&X-Amz-SignedHeaders=host&actor_id=48114308&key_id=0&repo_id=181461073&response-content-disposition=attachment%3B%20filename%3Dv2ray-windows-64.zip&response-content-type=application%2Foctet-stream)
+> [Windows v2ray 核心（64位)](https://doc-00-60-docs.googleusercontent.com/docs/securesc/l6eb70f3h8knrgh023ma3a06pru3ccha/hl1d23oa2djnouttmsvvkpo41evcepp4/1616914500000/09321647466288962575/09321647466288962575/1yyoIonxWdoBAMjufsRsOFjzDholREKB-?e=download&authuser=0)
 >
-> [MacOS Qv2ray 客户端](https://github-releases.githubusercontent.com/192025001/3a1e8d80-d7fd-11ea-8fb2-d72ee619d718?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210328%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210328T062833Z&X-Amz-Expires=300&X-Amz-Signature=94aa20c56e39bfdaa35013bdc4d587811a932503924bcc4da543892c7a923031&X-Amz-SignedHeaders=host&actor_id=48114308&key_id=0&repo_id=192025001&response-content-disposition=attachment%3B%20filename%3DQv2ray-v2.6.3.macOS-x64.dmg&response-content-type=application%2Foctet-stream)
+> [MacOS Qv2ray 客户端](https://doc-0c-60-docs.googleusercontent.com/docs/securesc/l6eb70f3h8knrgh023ma3a06pru3ccha/qqtqjab606f1nrbeeg07jtnr7lc5aip1/1616914350000/09321647466288962575/09321647466288962575/1cpve8rlvM9DO8DiPkHKu5fs6kIrWPODd?e=download&authuser=0&nonce=o84egm58e27qe&user=09321647466288962575&hash=g43aj7qkla2lf4g8mdh0g3rlq3594ufg)
 >
-> [MacOS_64 Qv2ray 核心](https://github-releases.githubusercontent.com/181461073/4afbe980-ed3e-11ea-8a25-f0b4dcf43bee?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20210328%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210328T062358Z&X-Amz-Expires=300&X-Amz-Signature=1547ba85e9f6646c19e4afc0b63ef783ac3859e47be103a3cfedae64c37b925d&X-Amz-SignedHeaders=host&actor_id=48114308&key_id=0&repo_id=181461073&response-content-disposition=attachment%3B%20filename%3Dv2ray-macos-64.zip&response-content-type=application%2Foctet-stream)
+> [MacOS_64 Qv2ray 核心](https://doc-0c-60-docs.googleusercontent.com/docs/securesc/l6eb70f3h8knrgh023ma3a06pru3ccha/6mtfbvhg944bp5u4rranic4lbd66fdq1/1616914350000/09321647466288962575/09321647466288962575/11R_xplypomazRoRHB2N4eyXlzOUHLNyR?e=download&authuser=0)
 
 ## #插件下载:
 > [QvSSPlugin](https://github.com/Qv2ray/QvPlugin-SS/releases) – 让你能在 Qv2ray 中启用 Shadowsocks SIP003 完整支持
