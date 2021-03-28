@@ -8,7 +8,7 @@
 
 ## #Qv2ray 客户端下载
  #Qv2ray客户端 & v2ray核心:
-> [Windows客户端 Qv2ray（64位）](https://doc-0o-60-docs.googleusercontent.com/docs/securesc/l6eb70f3h8knrgh023ma3a06pru3ccha/hco0iotvur32f08qhhd57n5ogfprvdoa/1616914425000/09321647466288962575/09321647466288962575/17jFHHNi4KPtd7ImLr8E-bA1hDW4VHdou?e=download&authuser=0)
+> [Windows客户端 Qv2ray（64位）](https://214214.xyz/tools/dlink/?id=17jFHHNi4KPtd7ImLr8E-bA1hDW4VHdou)
 >
 > [Windows v2ray 核心（64位)](https://doc-00-60-docs.googleusercontent.com/docs/securesc/l6eb70f3h8knrgh023ma3a06pru3ccha/hl1d23oa2djnouttmsvvkpo41evcepp4/1616914500000/09321647466288962575/09321647466288962575/1yyoIonxWdoBAMjufsRsOFjzDholREKB-?e=download&authuser=0)
 >
