@@ -10,11 +10,11 @@
  #Qv2ray客户端 & v2ray核心:
 > [Windows客户端 Qv2ray（64位）](https://214214.xyz/tools/dlink/?id=17jFHHNi4KPtd7ImLr8E-bA1hDW4VHdou)
 >
-> [Windows v2ray 核心（64位)](https://doc-00-60-docs.googleusercontent.com/docs/securesc/l6eb70f3h8knrgh023ma3a06pru3ccha/hl1d23oa2djnouttmsvvkpo41evcepp4/1616914500000/09321647466288962575/09321647466288962575/1yyoIonxWdoBAMjufsRsOFjzDholREKB-?e=download&authuser=0)
+> [Windows v2ray 核心（64位)](https://214214.xyz/tools/dlink/?id=1yyoIonxWdoBAMjufsRsOFjzDholREKB-)
 >
-> [MacOS Qv2ray 客户端](https://doc-0c-60-docs.googleusercontent.com/docs/securesc/l6eb70f3h8knrgh023ma3a06pru3ccha/qqtqjab606f1nrbeeg07jtnr7lc5aip1/1616914350000/09321647466288962575/09321647466288962575/1cpve8rlvM9DO8DiPkHKu5fs6kIrWPODd?e=download&authuser=0&nonce=o84egm58e27qe&user=09321647466288962575&hash=g43aj7qkla2lf4g8mdh0g3rlq3594ufg)
+> [MacOS Qv2ray 客户端](https://214214.xyz/tools/dlink/?id=1cpve8rlvM9DO8DiPkHKu5fs6kIrWPODd)
 >
-> [MacOS_64 Qv2ray 核心](https://doc-0c-60-docs.googleusercontent.com/docs/securesc/l6eb70f3h8knrgh023ma3a06pru3ccha/6mtfbvhg944bp5u4rranic4lbd66fdq1/1616914350000/09321647466288962575/09321647466288962575/11R_xplypomazRoRHB2N4eyXlzOUHLNyR?e=download&authuser=0)
+> [MacOS_64 Qv2ray 核心](https://214214.xyz/tools/dlink/?id=11R_xplypomazRoRHB2N4eyXlzOUHLNyR)
 
 ## #插件下载:
 > [QvSSPlugin](https://github.com/Qv2ray/QvPlugin-SS/releases) – 让你能在 Qv2ray 中启用 Shadowsocks SIP003 完整支持
