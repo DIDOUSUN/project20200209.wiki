@@ -44,3 +44,24 @@ Acme 脚本申请证书，是我们用到的最常见的一种证书的申请方
 >`~/.acme.sh/acme.sh  --issue -d mydomain.com   --standalone`
 >
 >![](https://i.imgur.com/Q76QuLs.png)
+
+# 安装证书到指定文件夹
+注意, 默认生成的证书都放在安装目录下: ~/.acme.sh/, 请不要直接使用此目录下的证书文件。
+正确的使用方法是使用 --install-cert 命令,并指定目标位置, 然后证书文件会被copy到相应的位置，比如下面的代码
+>`~/.acme.sh/acme.sh --installcert -d mydomain.com --key-file /root/private.key --fullchain-file /root/cert.crt`
+>![](https://i.imgur.com/dA0OnBz.png)
+上面的 /root/private.key 以及 /root/cert.crt 是把密钥和证书安装到 /root 目录，并改名为 private.key 和 cert.crt
+
+# 更新 Acme 脚本
+升级 Acme.sh 到最新版本
+
+>`~/.acme.sh/acme.sh --upgrade`
+
+如果你不想手动升级, 可以开启自动升级:
+
+>`~/.acme.sh/acme.sh  --upgrade  --auto-upgrade`
+
+之后, acme.sh 就会自动保持更新了.
+
+### 更新证书
+目前证书在 60 天以后会自动更新, 你无需任何操作. 今后有可能会缩短这个时间, 不过都是自动的, 你不用关心.
