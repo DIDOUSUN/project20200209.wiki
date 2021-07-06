@@ -1,7 +1,7 @@
 # 准备工作
->域名注册（[点击这里](www.freenom.com)）
+>域名注册([点击这里](https://www.freenom.com))
 >
->托管域名到 Cloudflare，提前做好解析（[点击这里](dash.cloudflare.com)）
+>托管域名到 Cloudflare，提前做好解析（[点击这里](https://dash.cloudflare.com)）
 >
 >后面 ACME 脚本申请证书，需要安装以后才可以进行使用，禁止直接使用 ACME 目录下面的证书文件
 
