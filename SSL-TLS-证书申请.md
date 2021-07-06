@@ -42,3 +42,5 @@ Acme 脚本申请证书，是我们用到的最常见的一种证书的申请方
 ### 80 端口空闲的验证申请
 如果你还没有运行任何 web 服务, 80 端口是空闲的, 那么 Acme.sh 还能假装自己是一个 WebServer, 临时监听在 80 端口, 完成验证
 >`~/.acme.sh/acme.sh  --issue -d mydomain.com   --standalone`
+>
+>![](https://i.imgur.com/Q76QuLs.png)
