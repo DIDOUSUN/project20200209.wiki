@@ -11,20 +11,28 @@ Acme 脚本申请证书，是我们用到的最常见的一种证书的申请方
 不管用下面的何种方式申请，都需要安装 Acme，有一部分的申请场景需要用到相关的插件，所以我们需要提前安装。
 
 下面环境的安装方式，大家根据自己的系统选择命令安装就好了。
->`apt update -y          #Debian/Ubuntu 命令`
->                                      
->`apt install -y curl    #Debian/Ubuntu 命令`
->
->`apt install -y socat    #Debian/Ubuntu 命令`
-
->`yum update -y          #CentOS 命令`
->
->`yum install -y curl    #CentOS 命令`
->
->`yum install -y socat    #CentOS 命令`
-
+>```
+>apt update -y          #Debian/Ubuntu 命令
+>```
+>```
+>apt install -y curl    #Debian/Ubuntu 命令
+>```
+>```
+>apt install -y socat    #Debian/Ubuntu 命令
+>```
+>```
+>yum update -y          #CentOS 命令
+>```
+>```
+>yum install -y curl    #CentOS 命令
+>```
+>```
+>yum install -y socat    #CentOS 命令
+>```
 # 安装 Acme 脚本
->`curl https://get.acme.sh | sh`
+>```
+>curl https://get.acme.sh | sh
+>```
 
 ### 重要申明
 
@@ -41,26 +49,32 @@ Acme 脚本申请证书，是我们用到的最常见的一种证书的申请方
 
 ### 80 端口空闲的验证申请
 如果你还没有运行任何 web 服务, 80 端口是空闲的, 那么 Acme.sh 还能假装自己是一个 WebServer, 临时监听在 80 端口, 完成验证
->`~/.acme.sh/acme.sh  --issue -d mydomain.com   --standalone`
->
->![](https://i.imgur.com/Q76QuLs.png)
+>```
+>~/.acme.sh/acme.sh  --issue -d mydomain.com   --standalone
+>```
+
+![](https://i.imgur.com/Q76QuLs.png)
 
 # 安装证书到指定文件夹
 注意, 默认生成的证书都放在安装目录下: ~/.acme.sh/, 请不要直接使用此目录下的证书文件。
 正确的使用方法是使用 --install-cert 命令,并指定目标位置, 然后证书文件会被copy到相应的位置，比如下面的代码
->`~/.acme.sh/acme.sh --installcert -d mydomain.com --key-file /root/private.key --fullchain-file /root/cert.crt`
->![](https://i.imgur.com/dA0OnBz.png)
+>```
+>~/.acme.sh/acme.sh --installcert -d mydomain.com --key-file /root/private.key --fullchain-file /root/cert.crt
+>```
+![](https://i.imgur.com/dA0OnBz.png)
+
 上面的 /root/private.key 以及 /root/cert.crt 是把密钥和证书安装到 /root 目录，并改名为 private.key 和 cert.crt
 
 # 更新 Acme 脚本
-升级 Acme.sh 到最新版本
+* **升级 Acme.sh 到最新版本**
+>```
+>~/.acme.sh/acme.sh --upgrade
+>```
 
->`~/.acme.sh/acme.sh --upgrade`
-
-如果你不想手动升级, 可以开启自动升级:
-
->`~/.acme.sh/acme.sh  --upgrade  --auto-upgrade`
-
+* **如果你不想手动升级, 可以开启自动升级:**
+>```
+>~/.acme.sh/acme.sh  --upgrade  --auto-upgrade
+>```
 之后, acme.sh 就会自动保持更新了.
 
 ### 更新证书
