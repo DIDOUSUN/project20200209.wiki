@@ -10,6 +10,6 @@
 
 > [Android位版本]()
 > 
-> [Win_64位版本]()
+> [Win_64位版本](https://214214.xyz/tools/dlink/?lz=iTP7hqch4gf)
 > 
 > [MacOS_64位版本]()
