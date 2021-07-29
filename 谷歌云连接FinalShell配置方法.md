@@ -1,3 +1,7 @@
+### [官方网址](https://www.hostbuf.com/)
+[Windows版下载地址](https://fox.didousun.workers.dev/finalshell_install.exe?rootId=0APzwBjv73RCPUk9PVA)
+
+[MacOS版下载地址](https://fox.didousun.workers.dev/finalshell_install.pkg?rootId=0APzwBjv73RCPUk9PVA)
 # 准备新的谷歌云VPS主机一台
 >1、使用gcp自带的浏览器shell登录vm实例
 >
