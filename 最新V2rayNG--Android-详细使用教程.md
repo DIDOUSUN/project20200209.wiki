@@ -36,7 +36,7 @@
 >
 >![](https://i.imgur.com/zUF49O6.png)
 # 4. 更改代理模式（分流设置/路由设置）
->![](https://i.imgur.com/PJqB0pd.png)
+>![](https://i.imgur.com/AusPQmI.png)
 >
 >![](https://i.imgur.com/YBsruKh.png)
 
