@@ -1,10 +1,10 @@
 ### SSR 客户端
 
-> [Android位版本](https://214214.xyz/tools/dlink/?id=1cxGDBOzBrxq8VnE1dVM_DAI38GpSWvER)
+> [Android位版本](https://fox.didousun.workers.dev/Android%25E5%25AE%25A2%25E6%2588%25B7%25E7%25AB%25AF/shadowsocksr-android-3.5.4.apk?rootId=0APzwBjv73RCPUk9PVA)
 > 
-> [Win_64位版本](https://214214.xyz/tools/dlink/?id=1hyCzEZB_j9Wqe955Pw9SSeTp17rKI6In)
+> [Win_64位版本](https://fox.didousun.workers.dev/WIN%25E5%25AE%25A2%25E6%2588%25B7%25E7%25AB%25AF/ShadowsocksR-win-4.9.2.zip?rootId=0APzwBjv73RCPUk9PVA)
 > 
-> [MacOS_64位版本](https://214214.xyz/tools/dlink/?id=1h3_lcIzEpO2Kt-4tyITgfpChx5epP7EY)
+> [MacOS_64位版本](https://fox.didousun.workers.dev/MacOS%25E5%25AE%25A2%25E6%2588%25B7%25E7%25AB%25AF/ShadowsocksX-NG-R8.dmg?rootId=0APzwBjv73RCPUk9PVA)
 
 ### Trojan 客户端
 
