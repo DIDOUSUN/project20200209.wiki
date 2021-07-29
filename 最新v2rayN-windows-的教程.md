@@ -1,5 +1,5 @@
 >
->#### V2rayN项目：[Github项目地址](https://github.com/2dust/v2rayN)
+>#### V2rayN项目：[GitHub 链接](https://github.com/2dust/v2rayN)
 >
 >#### 4.20 v2rayN windows：[点击下载](https://fox.didousun.workers.dev/WIN%25E5%25AE%25A2%25E6%2588%25B7%25E7%25AB%25AF/v2rayN-Core.zip?rootId=0APzwBjv73RCPUk9PVA)
 # win10安装V2rayN后续设置
