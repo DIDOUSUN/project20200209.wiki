@@ -1,7 +1,7 @@
 ## 正常的谷歌云盘是没有共享盘的
->
+
 ![](https://i.imgur.com/9EOAOtc.png)
->
+
 # Google Team Drive 申請網址:
 >[法文 申請網址, 申請方式一樣](https://team.gdrive.vip)  (推荐)
 >
