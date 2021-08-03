@@ -3,7 +3,7 @@
 >
 >#### V2rayN项目：[GitHub 链接](https://github.com/2dust/v2rayN)
 >
->#### 4.20 v2rayN windows：[点击下载](https://fox.didousun.workers.dev/WIN%25E5%25AE%25A2%25E6%2588%25B7%25E7%25AB%25AF/v2rayN-Core.zip?rootId=0APzwBjv73RCPUk9PVA)
+>#### 4.20 v2rayN windows：[点击下载](https://github.com/2dust/v2rayN/releases/download/4.20/v2rayN-Core.zip)
 # win10安装V2rayN后续设置
 ### 自由切换和更新 v2ray ｜ Xray内核
 1. 检查更新—更新v2rayN 客户端版本、v2Ray核心/Xray核心即相关geo规则集文件（geosite、geoip）
